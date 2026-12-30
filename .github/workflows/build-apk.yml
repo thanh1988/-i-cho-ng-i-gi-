@@ -15,6 +15,7 @@ jobs:
           node-version: '22'
       - run: |
           npm install --legacy-peer-deps --no-audit --no-fund
+          npm run build
       - run: |
           rm -rf android/app/src/main/assets
           mkdir -p android/app/src/main/assets
