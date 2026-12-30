@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #160f0a;
+    color: #f7ecd6;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100svh;
+    background-color: #160f0a;
+    background-image:
+      radial-gradient(ellipse 80% 55% at 50% 0%, rgba(214, 148, 56, 0.14), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 50% 100%, rgba(92, 52, 24, 0.22), transparent 75%);
+  }
+
+  button:focus-visible,
+  input:focus-visible {
+    outline: 3px solid #f2c057;
+    outline-offset: 2px;
+  }
+}
+
+/* Brass metallic plate surface */
+.brass-plate {
+  background: linear-gradient(
+    180deg,
+    #f3d893 0%,
+    #d5a44c 28%,
+    #b6802d 68%,
+    #e2bc6d 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 250, 224, 0.78),
+    inset 0 -2px 3px rgba(74, 46, 10, 0.52),
+    0 4px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Warm bakelite cream keycap */
+.bakelite-btn {
+  background: linear-gradient(180deg, #faf1dc 0%, #e7d4ad 100%);
+  color: #2b1a10;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -3px 0 rgba(133, 98, 50, 0.35),
+    0 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+.bakelite-btn:hover {
+  background: linear-gradient(180deg, #fff8e8 0%, #efdec0 100%);
+}
+
+.bakelite-btn:active {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 2px 3px rgba(72, 46, 16, 0.35),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* Recessed walnut control deck */
+.cabinet-recess {
+  background: linear-gradient(180deg, #1b120c 0%, #241810 100%);
+  box-shadow:
+    inset 0 3px 10px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 rgba(0, 0, 0, 0.9),
+    0 1px 0 rgba(235, 193, 120, 0.18);
+}
+
+/* Volume range slider styled as physical brass fader */
+input[type="range"].brass-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].brass-slider::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: 999px;
+  background: #140d09;
+  border: 1px solid rgba(224, 179, 84, 0.28);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+input[type="range"].brass-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  margin-top: -10px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #f5dba0 0%, #c89135 100%);
+  border: 2px solid #2b1a10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+input[type="range"].brass-slider::-moz-range-track {
+  height: 10px;
+  border-radius: 999px;
+  background: #140d09;
+  border: 1px solid rgba(224, 179, 84, 0.28);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+input[type="range"].brass-slider::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #f5dba0 0%, #c89135 100%);
+  border: 2px solid #2b1a10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scaleY(0.75);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+.sound-bar-1 {
+  animation: gentle-pulse 0.85s ease-in-out infinite;
+}
+.sound-bar-2 {
+  animation: gentle-pulse 0.65s ease-in-out 0.15s infinite;
+}
+.sound-bar-3 {
+  animation: gentle-pulse 0.95s ease-in-out 0.3s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sound-bar-1,
+  .sound-bar-2,
+  .sound-bar-3 {
+    animation: none;
+    opacity: 0.85;
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Đài Radio Thành Lê">
+  <rect width="512" height="512" rx="96" fill="#2b1a10"/>
+  <rect x="76" y="138" width="360" height="238" rx="34" fill="none" stroke="#e0b354" stroke-width="24"/>
+  <rect x="116" y="176" width="280" height="56" rx="14" fill="#1b110b" stroke="#c99535" stroke-width="8"/>
+  <line x1="144" y1="204" x2="368" y2="204" stroke="#ffbe4d" stroke-width="10" stroke-linecap="round"/>
+  <line x1="292" y1="186" x2="292" y2="222" stroke="#e55039" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#d4a246" stroke-width="10" fill="none" opacity="0.9">
+    <circle cx="256" cy="300" r="24"/>
+    <circle cx="256" cy="300" r="46"/>
+  </g>
+  <rect x="120" y="376" width="44" height="20" rx="6" fill="#e0b354"/>
+  <rect x="348" y="376" width="44" height="20" rx="6" fill="#e0b354"/>
+</svg>

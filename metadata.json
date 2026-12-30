@@ -1,0 +1,6 @@
+{
+  "name": "Đài Radio Thành Lê",
+  "description": "Đài Radio AM/FM Việt Nam phong cách cổ điển vỏ gỗ, chữ to rõ nét, lọc giọng trầm ấm và hẹn giờ tắt dành riêng cho người lớn tuổi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

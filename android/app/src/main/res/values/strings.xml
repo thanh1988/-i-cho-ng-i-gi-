@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Radio Thành Lê</string>
+    <string name="notification_channel_name">Phát thanh nền</string>
+    <string name="notification_channel_desc">Giữ Đài Radio Thành Lê phát liên tục khi tắt màn hình</string>
+</resources>
