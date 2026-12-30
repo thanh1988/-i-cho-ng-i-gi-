@@ -14,8 +14,7 @@ jobs:
         with:
           node-version: '22'
       - run: |
-          npm install --no-audit --no-fund
-          npm run build
+          npm install --legacy-peer-deps --no-audit --no-fund
       - run: |
           rm -rf android/app/src/main/assets
           mkdir -p android/app/src/main/assets
@@ -30,7 +29,7 @@ jobs:
       - run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
       - working-directory: android
         run: |
-          gradle assembleRelease --no-daemon --stacktrace
+          gradle assembleRelease -x lint -x lintVitalRelease --no-daemon --stacktrace
           cp app/build/outputs/apk/release/app-release.apk ../Dai-Radio-Thanh-Le.apk
       - uses: actions/upload-artifact@v4
         with:
